@@ -1,0 +1,1 @@
+import{Ft as e,Pt as t}from"./index-BDpOcNBR.js";var n=e(`<div class="container-fluid d-flex align-items-center" style="margin-top: 10px"><i class="mdi mdi-sync mdi-spin font-50px"></i> <h4>Loading...</h4></div>`);function r(e){var r=n();t(e,r)}export{r as default};
