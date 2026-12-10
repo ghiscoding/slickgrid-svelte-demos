@@ -65,9 +65,11 @@
     { id: '56', name: '56- Variable Row Height (metadata)' },
     { id: '57', name: '57- RTL (Right-to-Left)' },
     { id: '58', name: '58- Sticky Financial Report' },
+    { id: '59', name: '59- Formula Editor' },
+    { id: '60', name: '60- Calculated Columns' },
   ];
 
-  // eager loading exceptions for the first example and the two infinite-scroll demos,
+  // Match Vue's eager loading exceptions for the first example and the two infinite-scroll demos,
   // which have historically been sensitive to async route loading in Cypress.
   const eagerExampleComponents: Record<string, Component> = {
     '01': Example01,
@@ -166,9 +168,7 @@
     <ul class="navbar-nav">
       <li class="nav-item"><a class="nav-link" href="#/home" onclick={() => (menuOpen = false)}>Home</a></li>
       <li class="nav-item">
-        <a class="nav-link" href="https://ghiscoding.gitbook.io/slickgrid-svelte/">
-          Documentation
-        </a>
+        <a class="nav-link" href="https://ghiscoding.gitbook.io/slickgrid-svelte/"> Documentation </a>
       </li>
     </ul>
   </div>
@@ -178,9 +178,7 @@
   <aside id="panel-left" class="panel-wm-left" aria-label="Examples">
     <ul class="nav nav-pills nav-stacked">
       <li class="nav-item fw-bold nav-docs">
-        <a class="nav-link" href="https://ghiscoding.gitbook.io/slickgrid-svelte/">
-          📙 Documentation
-        </a>
+        <a class="nav-link" href="https://ghiscoding.gitbook.io/slickgrid-svelte/"> 📙 Documentation </a>
       </li>
       {#each examples as example (example.id)}
         <li class="nav-item">
